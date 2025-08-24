@@ -1,0 +1,5 @@
+{
+    "git.ignoreLimitWarning": true,
+    // Treat this folder as the Git root and ignore parent repositories
+    "git.openRepositoryInParentFolders": "never"
+}
